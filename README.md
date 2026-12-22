@@ -25,6 +25,10 @@ Antes pasé cinco años en Ripley Chile como analista comercial de internet. De 
 | [**Impulsa 360**](https://impulsa360.tech) | Agencia de marketing digital, desarrollo web y automatización |
 | [**GOZ Ecosistema**](https://gozecosistema.com) | Ecosistema de servicios para marcas y empresas en Maracaibo |
 
+## Código abierto
+
+- [**Planificador de viajes**](https://github.com/LCVEZ/planificador-viajes): itinerario por días, presupuesto y exportación al calendario. [Probar la demo](https://planificador-viajes-lcvez.vercel.app)
+
 La mayoría de los repositorios son privados porque pertenecen a clientes o a productos en marcha. Los que se puedan abrir irán apareciendo aquí.
 
 ## Herramientas
