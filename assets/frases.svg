@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 50" role="img" aria-label="CTO y cofundador de Aura. CEO de Impulsa 360 Agency. Productos web, automatización y marketing">
+  <style>
+    text { font: 600 24px Consolas, Menlo, monospace; fill: #A855F7; }
+    .frase { opacity: 0; animation: turno 12s steps(1) infinite; }
+    .cursor { animation: parpadeo 0.9s steps(1) infinite; }
+    @keyframes turno { 0% { opacity: 1; } 33.33%, 100% { opacity: 0; } }
+    @keyframes parpadeo { 50% { opacity: 0; } }
+    @keyframes tapa-0 { 0% { transform: translateX(0); } 14%, 28% { transform: translateX(345.6px); } 33.33%, 100% { transform: translateX(0); } }
+    @keyframes tapa-1 { 0% { transform: translateX(0); } 14%, 28% { transform: translateX(360.0px); } 33.33%, 100% { transform: translateX(0); } }
+    @keyframes tapa-2 { 0% { transform: translateX(0); } 14%, 28% { transform: translateX(590.4px); } 33.33%, 100% { transform: translateX(0); } }
+    @media (prefers-reduced-motion: reduce) { .frase, .cursor, .tapa { animation: none !important; } .frase:first-of-type { opacity: 1; } #corte-0 .tapa, .frase:first-of-type .tapa { transform: translateX(345.6px); } }
+  </style>
+  <defs>
+    <clipPath id="corte-0"><rect class="tapa" x="-118.4" width="345.6" height="50" style="animation: tapa-0 12s steps(24) 0s infinite" /></clipPath>
+    <clipPath id="corte-1"><rect class="tapa" x="-140.0" width="360.0" height="50" style="animation: tapa-1 12s steps(25) 4s infinite" /></clipPath>
+    <clipPath id="corte-2"><rect class="tapa" x="-485.6" width="590.4" height="50" style="animation: tapa-2 12s steps(41) 8s infinite" /></clipPath>
+  </defs>
+  <g class="frase" style="animation-delay: 0s">
+    <text x="227.2" y="33" textLength="345.6" clip-path="url(#corte-0)">CTO y cofundador de Aura</text>
+    <g class="tapa" style="animation: tapa-0 12s steps(24) 0s infinite"><rect class="cursor" x="230.2" y="12" width="3" height="28" fill="#EC1C8F" /></g>
+  </g>
+  <g class="frase" style="animation-delay: 4s">
+    <text x="220.0" y="33" textLength="360.0" clip-path="url(#corte-1)">CEO de Impulsa 360 Agency</text>
+    <g class="tapa" style="animation: tapa-1 12s steps(25) 4s infinite"><rect class="cursor" x="223.0" y="12" width="3" height="28" fill="#EC1C8F" /></g>
+  </g>
+  <g class="frase" style="animation-delay: 8s">
+    <text x="104.8" y="33" textLength="590.4" clip-path="url(#corte-2)">Productos web, automatización y marketing</text>
+    <g class="tapa" style="animation: tapa-2 12s steps(41) 8s infinite"><rect class="cursor" x="107.8" y="12" width="3" height="28" fill="#EC1C8F" /></g>
+  </g>
+</svg>

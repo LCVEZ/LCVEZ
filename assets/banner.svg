@@ -1,29 +1,46 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" role="img" aria-label="Luis Chavez. Tecnología y producto para pymes">
+  <style>
+    .luz-a { animation: flotar-a 11s ease-in-out infinite alternate; }
+    .luz-b { animation: flotar-b 9s ease-in-out infinite alternate; }
+    .ola-a { animation: ola 12s linear infinite; }
+    .ola-b { animation: ola 18s linear infinite reverse; }
+    .linea { stroke-dasharray: 420; animation: trazar 7s ease-in-out infinite; }
+    .nodo { transform-box: fill-box; transform-origin: center; animation: latir 7s ease-in-out infinite backwards; }
+    @keyframes flotar-a { to { transform: translate(-260px, 40px); } }
+    @keyframes flotar-b { to { transform: translate(300px, -50px); } }
+    @keyframes ola { to { transform: translateX(-1200px); } }
+    @keyframes trazar { 0% { stroke-dashoffset: 420; } 35%, 90% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+    @keyframes latir { 0%, 8% { transform: scale(0); } 16%, 90% { transform: scale(1); } 100% { transform: scale(0); } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+  </style>
   <defs>
-    <linearGradient id="linea" x1="0" x2="1">
-      <stop offset="0" stop-color="#6D28D9" />
+    <linearGradient id="base" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2E0F6B" />
+      <stop offset="0.55" stop-color="#6D28D9" />
       <stop offset="1" stop-color="#EC1C8F" />
     </linearGradient>
-    <radialGradient id="luz" cx="0.86" cy="0.3" r="0.6">
-      <stop offset="0" stop-color="#6D28D9" stop-opacity="0.55" />
-      <stop offset="1" stop-color="#6D28D9" stop-opacity="0" />
-    </radialGradient>
+    <radialGradient id="rosa"><stop offset="0" stop-color="#FF3DA5" stop-opacity="0.75" /><stop offset="1" stop-color="#FF3DA5" stop-opacity="0" /></radialGradient>
+    <radialGradient id="azul"><stop offset="0" stop-color="#22D3EE" stop-opacity="0.5" /><stop offset="1" stop-color="#22D3EE" stop-opacity="0" /></radialGradient>
+    <clipPath id="marco"><rect width="1200" height="300" rx="16" /></clipPath>
   </defs>
-  <rect width="1200" height="300" rx="16" fill="#0B0713" />
-  <rect width="1200" height="300" rx="16" fill="url(#luz)" />
-  <g fill="none" stroke="url(#linea)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M800 220L880 178L950 196L1030 122L1130 74" />
-  </g>
-  <g fill="#0B0713" stroke="#EC1C8F" stroke-width="3">
-    <circle cx="800" cy="220" r="7" />
-    <circle cx="880" cy="178" r="7" />
-    <circle cx="950" cy="196" r="7" />
-    <circle cx="1030" cy="122" r="7" />
-    <circle cx="1130" cy="74" r="7" />
-  </g>
-  <g font-family="Segoe UI, Helvetica, Arial, sans-serif">
-    <text x="64" y="142" font-size="68" font-weight="700" fill="#FFFFFF">Luis Chavez</text>
-    <text x="66" y="190" font-size="27" fill="#CFC6E0">Tecnología y producto para pymes</text>
-    <text x="66" y="236" font-size="19" fill="#9C8FB5">Maracaibo, Venezuela</text>
+  <g clip-path="url(#marco)">
+    <rect width="1200" height="300" fill="url(#base)" />
+    <circle class="luz-a" cx="1010" cy="60" r="300" fill="url(#rosa)" />
+    <circle class="luz-b" cx="420" cy="300" r="260" fill="url(#azul)" />
+    <path class="ola-a" d="M0 262Q150 226 300 262T600 262T900 262T1200 262T1500 262T1800 262T2100 262T2400 262V300H0Z" fill="#12062B" fill-opacity="0.45" />
+    <path class="ola-b" d="M0 276Q150 250 300 276T600 276T900 276T1200 276T1500 276T1800 276T2100 276T2400 276V300H0Z" fill="#12062B" fill-opacity="0.6" />
+    <path class="linea" d="M800 214L880 172L950 190L1030 116L1130 68" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+    <g fill="#FF3DA5" stroke="#fff" stroke-width="3">
+      <circle class="nodo" cx="800" cy="214" r="8" style="animation-delay: 0.00s" />
+      <circle class="nodo" cx="880" cy="172" r="8" style="animation-delay: 0.35s" />
+      <circle class="nodo" cx="950" cy="190" r="8" style="animation-delay: 0.70s" />
+      <circle class="nodo" cx="1030" cy="116" r="8" style="animation-delay: 1.05s" />
+      <circle class="nodo" cx="1130" cy="68" r="8" style="animation-delay: 1.40s" />
+    </g>
+    <g font-family="Segoe UI, Helvetica, Arial, sans-serif" fill="#fff">
+      <text x="64" y="138" font-size="72" font-weight="700">Luis Chavez</text>
+      <text x="67" y="186" font-size="28">Tecnología y producto para pymes</text>
+      <text x="67" y="222" font-size="19" fill-opacity="0.8">Maracaibo, Venezuela</text>
+    </g>
   </g>
 </svg>
