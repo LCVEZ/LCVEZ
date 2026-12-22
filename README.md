@@ -28,7 +28,7 @@ Antes pasé cinco años en Ripley Chile como analista comercial de internet. De 
 ## Proyectos públicos
 
 - [**Mudanzas André**](https://github.com/LCVEZ/mudanzas-andre): sitio de una empresa de mudanzas de Buenos Aires, con pruebas, integración continua y medición. [Ver el sitio](https://mudanzasandre.com.ar)
-- [**Planificador de viajes**](https://github.com/LCVEZ/planificador-viajes): itinerario por días, presupuesto y exportación al calendario. [Probar la demo](https://planificador-viajes-lcvez.vercel.app)
+- [**Planificador de viajes**](https://github.com/LCVEZ/planificador-viajes): app de viaje instalable con vuelos, gastos compartidos, documentos y mapa, que funciona sin conexión. [Probar la demo](https://planificador-viajes-lcvez.vercel.app)
 
 La mayoría de los repositorios son privados porque pertenecen a clientes o a productos en marcha. Los que se puedan abrir irán apareciendo aquí.
 
