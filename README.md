@@ -1,7 +1,7 @@
 <img src="assets/banner.svg" alt="Luis Chavez. Tecnología y producto para pymes" width="100%">
 
 <p align="center">
-  <img src="assets/frases.svg" alt="CTO y cofundador de Aura. CEO de Impulsa 360 Agency. Productos web, automatización y marketing" width="720">
+  <img src="assets/frases.svg" alt="CTO y cofundador de aurapyme.com. CEO de Impulsa 360 Agency. Productos web, automatización y marketing" width="720">
 </p>
 
 <p align="center">
@@ -13,7 +13,7 @@
 
 ## Sobre mí
 
-Soy cofundador y CTO de [Aura](https://aurapyme.com) y CEO de [Impulsa 360 Agency](https://impulsa360.tech). Trabajo en productos web, automatización y marketing para pequeñas y medianas empresas.
+Soy cofundador y CTO de [aurapyme.com](https://aurapyme.com) y CEO de [Impulsa 360 Agency](https://impulsa360.tech). Trabajo en productos web, automatización y marketing para pequeñas y medianas empresas.
 
 Antes pasé cinco años en Ripley Chile como analista comercial de internet. De ahí me quedó la costumbre de empezar por los números.
 
@@ -21,7 +21,7 @@ Antes pasé cinco años en Ripley Chile como analista comercial de internet. De 
 
 | Proyecto | Qué es |
 | --- | --- |
-| [**Aura**](https://aurapyme.com) | App financiera para pymes venezolanas: precios con margen real, flujo de caja y cierre de mes en bolívares y dólares |
+| [**aurapyme.com**](https://aurapyme.com) | App financiera para pymes venezolanas: precios con margen real, flujo de caja y cierre de mes en bolívares y dólares |
 | [**Impulsa 360**](https://impulsa360.tech) | Agencia de marketing digital, desarrollo web y automatización |
 | [**GOZ Ecosistema**](https://gozecosistema.com) | Ecosistema de servicios para marcas y empresas en Maracaibo |
 
