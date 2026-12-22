@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" role="img" aria-label="Luis Chavez. Tecnología y producto para pymes">
+  <defs>
+    <linearGradient id="linea" x1="0" x2="1">
+      <stop offset="0" stop-color="#6D28D9" />
+      <stop offset="1" stop-color="#EC1C8F" />
+    </linearGradient>
+    <radialGradient id="luz" cx="0.86" cy="0.3" r="0.6">
+      <stop offset="0" stop-color="#6D28D9" stop-opacity="0.55" />
+      <stop offset="1" stop-color="#6D28D9" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="300" rx="16" fill="#0B0713" />
+  <rect width="1200" height="300" rx="16" fill="url(#luz)" />
+  <g fill="none" stroke="url(#linea)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M800 220L880 178L950 196L1030 122L1130 74" />
+  </g>
+  <g fill="#0B0713" stroke="#EC1C8F" stroke-width="3">
+    <circle cx="800" cy="220" r="7" />
+    <circle cx="880" cy="178" r="7" />
+    <circle cx="950" cy="196" r="7" />
+    <circle cx="1030" cy="122" r="7" />
+    <circle cx="1130" cy="74" r="7" />
+  </g>
+  <g font-family="Segoe UI, Helvetica, Arial, sans-serif">
+    <text x="64" y="142" font-size="68" font-weight="700" fill="#FFFFFF">Luis Chavez</text>
+    <text x="66" y="190" font-size="27" fill="#CFC6E0">Tecnología y producto para pymes</text>
+    <text x="66" y="236" font-size="19" fill="#9C8FB5">Maracaibo, Venezuela</text>
+  </g>
+</svg>
